@@ -1,0 +1,19 @@
+# Keil build output and user-specific workspace state
+Objects/
+Listings/
+*.uvguix.*
+*.uvgui.*
+*.bak
+*.axf
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.build_log.htm
+
+# Python cache and operating-system files
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
